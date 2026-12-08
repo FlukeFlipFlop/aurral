@@ -113,9 +113,7 @@ function resolveLoginAuthFlags(bootstrap: ReturnType<typeof useAuth>["bootstrap"
 }
 
 function redirectToWebHubLogin() {
-  const basePath = getAppBasePath();
-  const query = basePath && basePath !== "/" ? `?base_path=${encodeURIComponent(basePath)}` : "";
-  window.location.assign(buildApiUrl(`/api/auth/hub/login${query}`));
+  window.location.assign(buildApiUrl("/api/auth/hub/login"));
 }
 
 function LoginCardHeader({
