@@ -2,7 +2,7 @@
 
 This is a fork of [Aurral](https://github.com/lklynet/aurral) that adds support for serving it under a sub-path such as `/aurral`, set at runtime with `BASE_PATH`. It also includes a fix for the "Add mapping" button (an upstream regression from [#2627](https://github.com/lklynet/aurral/pull/2627)).
 
-Based on upstream v3.4.0.
+Based on upstream v3.4.0. Fork releases are tagged `v<upstream version>-basepath.<n>`; the example below pins the current one.
 
 ## Run with Docker Compose
 
@@ -11,7 +11,7 @@ This fork publishes no Docker image, and the upstream image has no `BASE_PATH` s
 ```yaml
 services:
   aurral:
-    build: https://github.com/FlukeFlipFlop/aurral.git#main
+    build: https://github.com/FlukeFlipFlop/aurral.git#v3.4.0-basepath.1
     restart: unless-stopped
     ports:
       - "3001:3001"
